@@ -1,4 +1,5 @@
 ## Weekly Report ##   
 pat(19) respond for Burn down chart  
-tin(15) respond for sequence diagram.  
-jean(05) respond for use case diagram.
+tin(15) design sequence diagram.(first draft)  
+![sequence](https://github.com/typ7280/evilhangman/blob/master/sequence.png)  
+jean(05) design Use case diagram.
