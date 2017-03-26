@@ -8,4 +8,12 @@ Day          |Sprint |Date               |Add |Success|Remain
 4            |1      |16/03/2017         |0   |0      |0
 5            |1      |17/03/2017         |0   |0      |0
 6            |1      |18/03/2017         |3   |0      |3
-7            |1      |19/03/2017         |1   |0      |4
+7            |1      |19/03/2017         |1   |0      |4  
+  
+**Activity**
+***
+Backlog          |Date            |Action              |By
+-----------------|----------------|--------------------|--
+Use case diagram |18/03/2017      |Created in Backlog  |Jirachaya
+Sequence diagram |18/03/2017      |Created in Backlog  |Jirachaya
+Uml class diagram|18/03/2017      |Created in Backlog  |Jirachaya
