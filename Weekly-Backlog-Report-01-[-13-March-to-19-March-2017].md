@@ -15,7 +15,7 @@ Day          |Sprint |Date               |Add |Success|Remain
 Backlog          |Date            |Action              |By
 -----------------|----------------|--------------------|--
 Use case diagram |18/03/2017      |Created in Backlog  |Jirachaya
-Sequence diagram |18/03/2017      |Created in Backlog  |Jirachaya
+Sequence diagram |18/03/2017      |Created in Backlog  |Tin
 Uml class diagram|18/03/2017      |Created in Backlog  |Jirachaya
 Use case diagram |19/03/2017      |Moved to Doing      |Jirachaya
 Sequence diagram |19/03/2017      |Moved to Doing      |Tin
