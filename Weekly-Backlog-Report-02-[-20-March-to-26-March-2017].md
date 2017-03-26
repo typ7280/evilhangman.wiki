@@ -21,3 +21,4 @@ Uml class diagram|20/03/2017      |Moved to Doing      |Jirachaya
 Use case diagram |25/03/2017      |Moved to Complete   |Jirachaya
 Api document     |25/03/2017      |Created in Backlog  |Jirachaya
 Activity diagram |26/03/2017      |Moved to Completed  |Jirachaya
+Sequence diagram |26/03/2017      |Moved to Completed  |Tin
