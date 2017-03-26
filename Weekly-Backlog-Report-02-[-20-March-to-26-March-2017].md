@@ -14,9 +14,8 @@ Day          |Sprint |Date               |Add |Success|Remain
 ***
 Backlog          |Date            |Action              |By
 -----------------|----------------|--------------------|--
-Use case diagram |18/03/2017      |Created in Backlog  |Jirachaya
-Sequence diagram |18/03/2017      |Created in Backlog  |Jirachaya
-Uml class diagram|18/03/2017      |Created in Backlog  |Jirachaya
-Use case diagram |19/03/2017      |Moved to Doing      |Jirachaya
-Sequence diagram |19/03/2017      |Moved to Doing      |Tin
-Activity diagram |19/03/2017      |Created in Backlog  |Jirachaya
+Activity diagram |20/03/2017      |Moved to Doing      |Jirachaya
+Uml class diagram|20/03/2017      |Moved to Doing      |Jirachaya
+Use case diagram |25/03/2017      |Moved to Complete   |Jirachaya
+Api document     |25/03/2017      |Created in Backlog  |Jirachaya
+Activity diagram |26/03/2017      |Moved to Completed  |Jirachaya
