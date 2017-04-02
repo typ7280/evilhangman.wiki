@@ -11,3 +11,11 @@ Day          |Sprint |Date               |Add |Success|Remain
 5            |1      |31/03/2017         |0   |0      |2
 6            |1      |01/04/2017         |0   |0      |2
 7            |1      |02/04/2017         |1   |1      |2
+**Activity**
+***
+Backlog               |Date            |Action              |By
+----------------------|----------------|--------------------|--
+Edit Sequence diagram |2/04/2017       |Created in Backlog  |Tin
+Edit Sequence diagram |2/04/2017       |Moving to Doing     |Tin
+Edit Sequence diagram |2/04/2017       |Moving to Complete  |Tin
+
