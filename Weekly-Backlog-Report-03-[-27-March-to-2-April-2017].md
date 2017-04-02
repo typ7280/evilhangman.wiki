@@ -19,4 +19,5 @@ Backlog               |Date            |Action              |By
 Edit Sequence diagram |2/04/2017       |Created in Backlog  |Tin
 Edit Sequence diagram |2/04/2017       |Moving to Doing     |Tin
 Edit Sequence diagram |2/04/2017       |Moving to Complete  |Tin
+Api document          |2/04/2017       |Moving to Doing     |Jirachaya
 
