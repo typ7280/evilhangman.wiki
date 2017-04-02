@@ -1,6 +1,6 @@
 ![UMLclass](https://github.com/typ7280/evilhangman/blob/master/class_diagram%20(2).png)    
 ***
-**Player **
+**Player**
        	-inputLength --> player input number of word length into system for let system order word_temp to find words that length of word match to the number that has been input.  
 	-guess --> let player input letter into the system.  
 ***
