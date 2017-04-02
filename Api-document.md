@@ -1,5 +1,16 @@
-system   
-	-inputLength --> player input number of word length into system for let system order word_temp to find words that length of word match to the number that has been input.  
+![UMLclass](https://github.com/typ7280/evilhangman/blob/master/class_diagram%20(2).png)    
+***
+**Player **
+       	-inputLength --> player input number of word length into system for let system order word_temp to find words that length of word match to the number that has been input.  
 	-guess --> let player input letter into the system.  
-	-isGuess --> system จะ process ว่าตัวอักษรที่ใส่ลงไป  
-	-quit --> อยากเล่นต่อไหม เป็น boolean  
+***
+**System**
+        -main --> driver class.  
+        -checkDuplicate --> check letter that player choose duplicate or not.
+        -checkLetterMatch --> check letter that player choose match to the word that system pick or not.  
+        -changeWord --> System will change word when player guess letter that match in the word.
+        -decreaseLetter --> decrease letter when player choose that letter. 
+        -quit --> ask player after finish the game that player want to play another game or not.  
+***
+**Word_temp**
+       -findWord --> find the word from dictionary that length of word equal to the number that player input.       
