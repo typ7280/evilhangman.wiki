@@ -1,6 +1,6 @@
 **Burndown Chart at 2/April/2017**
 ***  
-
+![Burndown](https://github.com/typ7280/evilhangman/blob/master/Burndown%20Chart(3).png)  
 ***
 Day          |Sprint |Date               |Add |Success|Remain
 -------------|-------|-------------------|----|-------|-----
