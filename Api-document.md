@@ -6,11 +6,11 @@
 ***
 **System**  
         -main --> driver class.  
-        -checkDuplicate --> check letter that player choose duplicate or not.
-        -checkLetterMatch --> check letter that player choose match to the word that system pick or not.  
-        -changeWord --> System will change word when player guess letter that match in the word.
-        -decreaseLetter --> decrease letter when player choose that letter. 
-        -quit --> ask player after finish the game that player want to play another game or not.  
+        -checkDuplicate --> check letter that player choose duplicate or not.  
+        -checkLetterMatch --> check letter that player choose match to the word that system pick or not.    
+        -changeWord --> System will change word when player guess letter that match in the word.  
+        -decreaseLetter --> decrease letter when player choose that letter.   
+        -quit --> ask player after finish the game that player want to play another game or not.    
 ***
 **Word_temp**  
        -findWord --> find the word from dictionary that length of word equal to the number that player input.       
