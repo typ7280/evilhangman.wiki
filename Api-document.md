@@ -1,4 +1,4 @@
-![UMLclass](https://github.com/typ7280/evilhangman/blob/master/class_diagram%20(2).png)    
+![classdiagram](https://github.com/typ7280/evilhangman/blob/master/17758113_1317869881623624_11194508_n.png)    
 ***
 **Player**  
        	-inputLength --> player input number of word length into system for let system order word_temp to find words that length of word match to the number that has been input.  
