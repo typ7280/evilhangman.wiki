@@ -16,5 +16,5 @@ Day          |Sprint |Date               |Add |Success|Remain
 ***
 Backlog          |Date            |Action              |By
 -----------------|----------------|--------------------|--
-Activity diagram |11/04/2017      |Moved to Complete   |Jirachaya
+Api document     |11/04/2017      |Moved to Complete   |Jirachaya
 Uml class diagram|11/04/2017      |Moved to Complete   |Jirachaya
