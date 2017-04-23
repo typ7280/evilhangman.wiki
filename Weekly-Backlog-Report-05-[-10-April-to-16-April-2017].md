@@ -1,1 +1,1 @@
-[https://github.com/typ7280/evilhangman/blob/master/Burndown%20Chart(5).png](Burndown)
+![burndown](https://github.com/typ7280/evilhangman/blob/master/Burndown%20Chart(5).png)
