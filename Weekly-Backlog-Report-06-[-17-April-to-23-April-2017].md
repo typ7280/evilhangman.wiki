@@ -1,1 +1,1 @@
-gh
+![Burndown](https://github.com/typ7280/evilhangman/blob/master/Burndown%20Chart(6).png)
